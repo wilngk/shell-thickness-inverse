@@ -1,0 +1,6 @@
+jax
+jaxopt==0.8.5
+optax
+numpy
+matplotlib
+pytest          # tests only
